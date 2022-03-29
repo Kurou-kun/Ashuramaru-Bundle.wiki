@@ -5,7 +5,7 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 ### First you need to install this program via rainmeter skin introduction or via link below.
 [DOWNLOAD MSIAFTERBURNER](https://github.com/Kurou-kun/Ashuramaru-Bundle/raw/main/Installs/MSIAfterburnerSetup464.exe)
 
-### Second, after install open this program and navigate to settings
+### Second, after install open this program and navigate to settings (look of your MSIAfterburner may vary, you can change it in interface settings)
 
 ![](https://i.imgur.com/neMbGyR.png)
 
