@@ -35,3 +35,6 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 * Fan tachometer
 
 ![](https://i.imgur.com/sJizByJ.png)
+
+### Hit Apply or OK to complete and you have setted up your MSI Afterburner
+## You are ready to use Ashuramaru Bundle Suite!
