@@ -1,4 +1,4 @@
-# Welcome to the Ashuramaru-Bundle wiki!
+# Home
 
 _Here you can find various guides or tips regarding Ashuramaru Bundle._
 
