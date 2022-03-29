@@ -1,3 +1,36 @@
 # MSI Afterburner Setup
 
 _Here you will be instructed on how to prepeare your MSIAfterburner to work with Ashuramaru Bundle suite._
+
+### First you need to install this program via rainmeter skin introduction or via link below.
+[DOWNLOAD MSIAFTERBURNER](https://github.com/Kurou-kun/Ashuramaru-Bundle/raw/main/Installs/MSIAfterburnerSetup464.exe)
+
+### Second, after install open this program and navigate to settings
+
+![](https://i.imgur.com/neMbGyR.png)
+
+### Then check few options
+
+* Synchronize settings for similar graphics processors
+* Start with Windows
+* Start minimized
+* Enable hardware control and monitoring
+* Enable low-level hardware access interface (user mode)
+* Unlock voltage monitoring
+
+![](https://i.imgur.com/4hPbPWi.png)
+
+### After that navigate to Monitoring tab and check and move to top every option which I pointed out
+
+* CPU clock
+* CPU temperature
+* Memory Clock
+* GPU usage
+* Core Clock
+* GPU voltage
+* GPU temperature
+* Fan Speed
+* Memory Usage
+* Power
+* Fan tachometer
+![](https://i.imgur.com/sJizByJ.png)
