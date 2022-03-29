@@ -1,5 +1,3 @@
-# Home
-
 _Here you can find various guides or tips regarding Ashuramaru Bundle._
 
 ## Table of Contents
