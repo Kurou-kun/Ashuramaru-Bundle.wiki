@@ -33,4 +33,5 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 * Memory Usage
 * Power
 * Fan tachometer
+
 ![](https://i.imgur.com/sJizByJ.png)
