@@ -1,5 +1,4 @@
 # Sidebar
-
 ### [Wiki](https://github.com/Kurou-kun/Ashuramaru-Bundle/wiki)
 * [Setup MSI Afterburner](https://github.com/Kurou-kun/Ashuramaru-Bundle/wiki/GUIDE---MSI-Afterburner---Setup)
 * [Setup HWInfo64](https://github.com/Kurou-kun/Ashuramaru-Bundle/wiki/GUIDE---Ashuramaru-Bundle---HWInfo64-Setup)
