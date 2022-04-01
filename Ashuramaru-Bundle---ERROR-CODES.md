@@ -1,6 +1,6 @@
 # Ashuramaru Bundle Error Codes List
 
-_Here you can learn which error code represent what._
+_Here you can learn which error code represents what._
 
     ERROR 100
 This error code represents connection error from webparser or similiar plugin which can't connect to destination adress.
