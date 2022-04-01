@@ -3,7 +3,7 @@
 _Here you can learn which error code represent what._
 
     ERROR 100
-This error code represents connection error with adress destination from webparser plugin or similiar ones.
+This error code represents connection error from webparser or similiar plugin which can't connect to destination adress.
 
     ERROR 101
 This error code represents regular expression which is unable to successfully parse the information from the destination adress.
