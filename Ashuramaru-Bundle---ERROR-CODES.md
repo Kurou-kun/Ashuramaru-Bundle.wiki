@@ -1,0 +1,18 @@
+# Ashuramaru Bundle Error Codes List
+
+_Here you can learn which error code represent what._
+
+    ERROR 100
+This error code represents connection error with adress destination from webparser plugin or similiar ones.
+
+    ERROR 101
+This error code represent regular expression which is unable to successfully parse the information from the destination adress.
+
+    ERROR 102
+This error code represents download error which surpasses the webparser or simillar plugin to download file from destination adress.
+
+    ERROR 110
+This error code represents high GPU usage.
+
+    ERROR 111
+This error code represents high CPU usage.
