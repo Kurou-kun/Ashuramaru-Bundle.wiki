@@ -5,7 +5,7 @@ _Here you will be instructed on how to prepeare your HWInfo64 to work with Ashur
 ### First you need to install this program via rainmeter skin introduction or via link below.
 [DOWNLOAD HWINFO64](https://github.com/Kurou-kun/Ashuramaru-Bundle/raw/main/Installs/hwi_720.exe)
 
-### Socond, after install run the program, you will be greeted with this screen.
+### Second, after install run the program, you will be greeted with this screen.
 * Click Settings and check options showed below on picture
 
 ![](https://i.imgur.com/2FWKga6.png)
