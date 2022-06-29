@@ -22,6 +22,25 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 
 ### After that navigate to Monitoring tab and check and move to top every option which I pointed out
 
+### After 1.1.0
+
+* CPU clock
+* CPU temperature
+* Memory Clock
+* GPU usage
+* Core Clock
+* GPU voltage
+* GPU temperature
+* Fan Speed
+* Memory Usage
+* Power
+* Fan tachometer
+* RAM usage
+* RAM usage / process
+* CPU power
+
+### Before 1.1.0
+
 * CPU clock
 * CPU temperature
 * Memory Clock
