@@ -24,6 +24,7 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 
 ### After 1.1.0
 
+* CPU usage
 * CPU clock
 * CPU temperature
 * Memory Clock
@@ -31,13 +32,16 @@ _Here you will be instructed on how to prepeare your MSIAfterburner to work with
 * Core Clock
 * GPU voltage
 * GPU temperature
-* Fan Speed
 * Memory Usage
+* Fan Speed
 * Power
 * Fan tachometer
 * RAM usage
 * RAM usage / process
+* Memory usage / process
 * CPU power
+* Framerate
+* Power percent
 
 ### Before 1.1.0
 
