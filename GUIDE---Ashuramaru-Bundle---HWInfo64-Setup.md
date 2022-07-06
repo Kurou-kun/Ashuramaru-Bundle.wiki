@@ -23,19 +23,23 @@ _Here you will be instructed on how to prepeare your HWInfo64 to work with Ashur
 
 ### After 1.1.0
 
-* [System] Physical Memory Used | Index Number: 0
-* [CPU [#0]: _Your CPU name_] Core Clocks | Index Number: 1
-* [CPU [#0]: _Your CPU name_] Core Package | Index Number: 2
-* [GPU [#0]: _Your GPU name_] GPU Temperature | Index Number: 4
-* [GPU [#0]: _Your GPU name_] GPU Core Voltage | Index Number: 5
-* [GPU [#0]: _Your GPU name_] GPU Fan | Index Number: 6
-* [GPU [#0]: _Your GPU name_] GPU Power | Index Number: 7
-* [GPU [#0]: _Your GPU name_] GPU Clock | Index Number: 8
-* [GPU [#0]: _Your GPU name_] GPU Memory Clock | Index Number: 9
-* [GPU [#0]: _Your GPU name_] GPU Memory Usage | Index Number: 11
-* [GPU [#0]: _Your GPU name_] GPU Core Load | Index Number: 10
-* [GPU [#0]: _Your GPU name_] GPU Fan | Index Number: 12
-* [GPU [#0]: _Your GPU name_] GPU Memory Allocated | Index Number: 13
+* [System] Virtual Memory Comitted | Index Number: 0
+* [System] Virtual Memory Load | Index Number: 1
+* [System] Physical Memory Used | Index Number: 2
+* [System] Physical Memory Load | Index Number: 3
+* [CPU [#0]: _Your CPU name_] Core Clocks | Index Number: 5
+* [CPU [#0]: _Your CPU name_] Total CPU Usage | Index Number: 4
+* [CPU [#0]: _Your CPU name_] Core Package | Index Number: 6
+* [GPU [#0]: _Your GPU name_] GPU Temperature | Index Number: 8
+* [GPU [#0]: _Your GPU name_] GPU Core Voltage | Index Number: 9
+* [GPU [#0]: _Your GPU name_] GPU Fan | Index Number: 10
+* [GPU [#0]: _Your GPU name_] GPU Power | Index Number: 11
+* [GPU [#0]: _Your GPU name_] GPU Clock | Index Number: 12
+* [GPU [#0]: _Your GPU name_] GPU Memory Clock | Index Number: 13
+* [GPU [#0]: _Your GPU name_] GPU Core Load | Index Number: 14
+* [GPU [#0]: _Your GPU name_] GPU Memory Usage | Index Number: 15
+* [GPU [#0]: _Your GPU name_] GPU Fan | Index Number: 16
+* [GPU [#0]: _Your GPU name_] GPU Memory Allocated | Index Number: 17
 
 ### Before 1.1.0
 
