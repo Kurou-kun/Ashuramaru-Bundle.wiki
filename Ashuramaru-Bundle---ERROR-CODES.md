@@ -16,3 +16,9 @@ This error code represents high GPU usage.
 
     ERROR 111
 This error code represents high CPU usage.
+
+    ERROR 112
+This error code represents high CPU temperature.
+
+    ERROR 113
+This error code represents high GPU temperature.
